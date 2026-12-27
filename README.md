@@ -14,6 +14,16 @@ O foco inicial é a graduação em Medicina. Queremos que o estudante possa ler 
 
 Os três formatos partem do mesmo roteiro. Isso permite ao professor revisar a explicação antes de investir tempo na narração e na montagem do vídeo.
 
+## Liberdade de expressão pedagógica com rigor científico
+
+**Se o organismo regula a pressão arterial, como ela pode permanecer elevada?** Essa pergunta pode abrir uma aula de Farmacologia. A turma começa distinguindo os ajustes rápidos da circulação do controle de longo prazo pelos rins. Quando a pergunta volta, os estudantes já podem discutir como esses mecanismos continuam atuando na hipertensão e o que as fontes ainda deixam em aberto.
+
+Esse percurso orienta a escrita do roteiro. A estrutura da aula é fixa, mas o professor tem espaço para variar o ritmo, fazer uma analogia e retomar uma ideia. Para explicar um mecanismo, por exemplo, a orientação pode ser dedicar um período ao estímulo, outro à resposta do organismo e um terceiro à consequência. Se a turma precisar de mais uma frase para entender a ligação, há espaço para ela. O que orienta a extensão da fala é o raciocínio que o estudante precisa acompanhar.
+
+A revisão volta à perspectiva de quem ouve. Imagine que a aula descreva dois mecanismos em sequência. **O aluno poderia concluir que o segundo só entra em ação quando o primeiro falha?** Para conferir essa interpretação, é preciso procurar na bibliografia uma passagem que sustente a dependência entre eles. Encontrar os dois mecanismos no mesmo capítulo, por si só, não responde à pergunta.
+
+Quando uma transição induz ao erro, o professor pode comparar a fala original com uma proposta de correção localizada, consultar a fonte e decidir o que mudar. Assim, uma boa explicação pode conservar sua voz e suas analogias enquanto ganha precisão.
+
 ## Como o conteúdo é preparado
 
 1. **O professor define o percurso.** O plano de ensino estabelece objetivos, ordem e profundidade. A bibliografia escolhida orienta a explicação.
@@ -45,7 +55,7 @@ As consultas externas são opcionais. O revisor pode conferir os termos público
 
 O piloto de **Farmacologia do Sistema Cardiovascular** produziu um roteiro de **30 páginas** e uma videoaula de aproximadamente **63 minutos**, com **74 cenas narradas**, cinco partes e um capítulo final de referências.
 
-A etapa atual investiga a qualidade das explicações e a fidelidade às fontes. A consulta bibliográfica já foi testada com publicações reais, separadamente da geração da aula. O próximo passo é avaliar como dois modelos locais interpretam, de forma independente, as mesmas passagens e onde deixam de reconhecer informações relevantes.
+A etapa atual investiga como revisar o raciocínio que a aula transmite. Em um ensaio com o MedGemma local, uma revisão geral deixou passar uma relação causal sem apoio nas fontes. Ao receber uma pergunta específica sobre aquela passagem, o mesmo modelo reconheceu a lacuna. Algumas citações ainda exigiram conferência. É um resultado de uma amostra, e a avaliação do roteiro completo continua em andamento.
 
 Também queremos testar o processo em outras disciplinas da graduação, respeitando o que cada uma exige: explicar mecanismos, interpretar figuras, comparar estudos ou discutir casos. A revisão docente e especializada continua essencial. O projeto tem finalidade educacional e não oferece orientação para decisões clínicas individuais.
 
