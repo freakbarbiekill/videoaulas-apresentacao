@@ -1,50 +1,52 @@
-# Do plano de ensino à videoaula
+Do plano de ensino à videoaula
 
-**Desenvolvimento de software e pesquisa em inteligência artificial para a educação médica**
+Desenvolvimento de software e pesquisa em inteligência artificial para a educação médica
 
-Como transformar uma bibliografia extensa em uma aula que ajude o estudante a compreender um mecanismo, explicar por que ele ocorre e reconhecer quando aquela explicação se aplica?
+Como transformar materiais de ensino e literatura científica extensa em uma videoaula que ajude o estudante a compreender um mecanismo, explicar por que ele ocorre e reconhecer em quais condições aquela explicação se aplica?
 
-Essa pergunta orienta o desenvolvimento de um sistema que parte do plano de ensino e das referências indicadas pelo professor para produzir roteiros de estudo, slides e videoaulas narradas. O software desenvolvido no projeto integra as etapas de produção, da análise da bibliografia à montagem da videoaula, combinando automação, inteligência artificial local e supervisão humana. Seu primeiro campo de aplicação é a graduação em Medicina.
+Essa pergunta orienta o desenvolvimento de um sistema automatizado que parte de um material de entrada — como slides de aula, plano de ensino ou objetivos pedagógicos — para produzir roteiros de estudo e videoaulas narradas com sustentação científica rastreável. O software integra todas as etapas de produção em uma arquitetura híbrida, combinando mecanismos determinísticos e inteligência artificial local. Seu primeiro campo de aplicação é a graduação em Medicina.
+O que orienta o projeto
 
-## O que orienta o projeto
+O rigor científico vale tanto para o conteúdo ensinado quanto para a forma de ensinar. Uma explicação pode estar factualmente correta e, ainda assim, deixar o estudante sem entender como um conceito se conecta ao seguinte. Por isso, o sistema avalia cada aula sob duas perguntas: o que sustenta cientificamente cada afirmação? E que razões pedagógicas indicam que essa apresentação favorece a compreensão?
 
-**O rigor científico vale tanto para o que se ensina quanto para a maneira de ensinar.** Uma explicação pode estar correta e ainda deixar o estudante sem entender como uma ideia se liga à seguinte. Por isso, o projeto considera duas perguntas ao avaliar uma aula: o que sustenta cada afirmação? E que razões temos para esperar que a forma de apresentá-la favoreça a aprendizagem?
+A concepção pedagógica apoia-se em princípios da aprendizagem significativa, da teoria da carga cognitiva e da aprendizagem multimídia, mirando a autonomia intelectual do estudante. Traduzir ciência para uma linguagem acessível não significa empobrecer o vocabulário: a aula organiza os conceitos em progressão lógica, explicita fundamentos necessários e preserva a nomenclatura técnica real — estruturas, vias, enzimas, escores e fármacos — para que o aluno reconheça esses termos na literatura e na prática médica.
 
-As decisões pedagógicas devem considerar a pesquisa em educação, ciência da aprendizagem e educação médica, levando em conta o público, os objetivos da aula e os limites das evidências disponíveis.
+Dois compromissos arquiteturais complementam essa base:
 
-Outro compromisso é a **generalização**. O objetivo é que o mesmo processo possa atender a diferentes disciplinas, bibliografias e planos de ensino, sem depender de uma aula pronta como modelo de resposta.
+    Generalização real: o mesmo mecanismo deve atender a diferentes disciplinas, temas e formatos de entrada, sem depender de ajustes manuais específicos para cada aula.
 
-## Três etapas, um compromisso com o significado
+    Reconhecimento de limitações: quando o tema não está coberto por uma biblioteca compatível, quando faltam evidências suficientes ou quando há falha de leitura na entrada, o sistema não preenche lacunas com suposições — ele bloqueia a produção e informa o motivo.
 
-Considere uma situação comum em Medicina: o efeito de uma intervenção depende de uma condição específica. O desafio é preservar essa condição desde a leitura da fonte até o momento em que o estudante ouve a explicação e observa a imagem.
+Três etapas, um compromisso com o significado
 
-### 1. Ingestão · Da bibliografia à base documental
+Considere uma situação comum em Medicina: o efeito de uma intervenção depende de uma condição clínica específica. O desafio é preservar essa condição desde a leitura da fonte até o momento em que o estudante ouve a explicação e observa a imagem.
+1. Ingestão e sustentação · Do escopo à base documental
 
-O plano de ensino delimita as questões que a aula precisa abordar. Livros, diretrizes e protocolos dão sustentação ao conteúdo. O objetivo é permitir que o professor identifique a origem das informações, reconheça divergências e saiba onde ainda faltam evidências.
+O material de entrada delimita o escopo e os objetivos pedagógicos — estejam eles em texto, tabelas, gráficos, diagramas ou casos clínicos. A sustentação científica, porém, prevalece a partir de livros-texto consolidados, diretrizes clínicas e literatura científica verificada, considerando nível de evidência, qualidade metodológica e aplicabilidade clínica — não apenas a data de publicação. O sistema mantém vínculo rastreável entre cada afirmação e sua fonte, distingue defasagem temporal de controvérsia científica real e verifica a cobertura final diretamente contra a entrada original.
 
-No exemplo, é preciso recuperar a passagem que descreve tanto o efeito quanto as condições em que foi observado.
+No exemplo, é preciso recuperar não apenas o efeito da intervenção, mas a passagem que delimita em quais condições ele foi observado e com qual força de evidência.
+2. Roteiro · Da evidência à compreensão
 
-### 2. Roteiro · Da evidência à compreensão
+O roteiro reorganiza os conceitos em uma unidade pedagógica coerente, conectando conhecimentos prévios, relações causais e aplicações clínicas, sem fragmentação nem redundâncias. Quando há divergência científica relevante, o roteiro expõe as posições e os limites das evidências em vez de forçar um consenso artificial.
 
-O roteiro organiza os conceitos em uma sequência que ajude o estudante a relacionar conhecimentos prévios, acompanhar o raciocínio e aplicar o que aprendeu. Há espaço para diferentes formas de explicar, desde que se preservem o significado científico e os limites das fontes.
+Aqui, a pergunta passa a ser: por que aquela condição muda o efeito da intervenção? Uma boa explicação ajuda o estudante a compreender o mecanismo e a prever o que mudaria se a condição fosse outra.
+3. Videoaula · Do raciocínio à experiência audiovisual
 
-Aqui, a pergunta passa a ser: **por que aquela condição muda o efeito da intervenção?** Uma boa explicação deve ajudar o estudante a perceber o que mudaria se a condição fosse outra.
+Narração, texto em tela, figuras e diagramas trabalham em sincronia para reduzir sobrecarga cognitiva e direcionar a atenção do estudante para as relações científicas relevantes.
 
-### 3. Videoaula · Do raciocínio à experiência audiovisual
+No exemplo, um gráfico simplificado pode sugerir que o efeito ocorre sempre, mesmo quando a narração explica a restrição. A coerência entre o que se vê e o que se ouve faz parte da precisão científica da aula.
+Automação e o papel do professor
 
-Narração, imagens e ritmo de apresentação precisam trabalhar em conjunto. O desafio pedagógico é orientar a atenção do estudante para a relação que ele precisa compreender.
+A pipeline é concebida para operar de forma integralmente automatizada: quando uma revisão identifica problemas científicos ou pedagógicos, corrige-se o mecanismo generalizável — nunca a aula isolada por edição manual.
 
-No exemplo, um gráfico pode sugerir que o efeito ocorre sempre, mesmo quando a narração explica a restrição. A coerência entre o que se vê e o que se ouve faz parte da precisão científica da aula.
+Isso não substitui o docente; reposiciona seu papel. Cabe ao professor definir os objetivos de aprendizagem, orientar a curadoria das bibliotecas de referência e exercer a decisão acadêmica de aprovar e liberar o material para uso educacional. A aula fornece subsídios para a formação médica, sem pretender substituir a prática clínica, o diálogo docente ou a formação continuada.
+Estágio de desenvolvimento
 
-## O papel do professor
+Uma produção piloto percorreu todas as etapas da pipeline e resultou em uma videoaula de aproximadamente 63 minutos. A fase atual concentra-se na revisão científica e pedagógica do roteiro e no refinamento dos mecanismos de verificação a partir dos problemas observados.
 
-O professor define os objetivos de aprendizagem e orienta a escolha das referências. A automação apoia a produção dos materiais. A interpretação de divergências, a avaliação pedagógica e a decisão de liberar uma aula para uso educacional permanecem sob responsabilidade humana.
+O piloto demonstrou a viabilidade técnica do fluxo ponta a ponta em uma aula. A próxima etapa envolve validação empírica em entradas variadas de diferentes disciplinas — verificando generalização, prevenção de regressões e, posteriormente, o impacto real sobre a compreensão, a retenção e a aplicação do conhecimento pelos estudantes.
 
-## Estágio de desenvolvimento
-
-Uma produção piloto percorreu as três etapas e resultou em uma videoaula de aproximadamente 63 minutos. A rodada atual concentra-se na revisão científica e pedagógica do roteiro.
-
-O piloto demonstrou a viabilidade técnica do fluxo em uma aula. A aplicação a outras disciplinas e os efeitos sobre a compreensão, a retenção e a capacidade de aplicar o conhecimento ainda precisam ser avaliados.
+Essa versão funciona bem tanto para uma página institucional/portfólio quanto para apresentar o projeto a professores de Medicina ou bancas de pesquisa. Se o destino final for um público bem específico (como edital de fomento, README técnico ou apresentação para coordenação de curso), vale calibrar o peso entre a parte de engenharia e a parte educacional.
 
 ## Autoria e propriedade intelectual
 
